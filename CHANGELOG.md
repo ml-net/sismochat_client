@@ -4,6 +4,19 @@ All notable changes to this project are documented in this file.
 
 Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [v0.4.1] - 2026-12-28 — Security Dependency Batch
+
+### Security
+
+- Resolve open Dependabot alerts via `npm audit fix` (#170), lockfile only
+- vite (critical, dev server RCE), cross-spawn (critical)
+- vue-i18n and @intlify/*: XSS and prototype pollution fixes (high)
+- vue, nanoid, source-map-js, js-yaml, fast-uri, brace-expansion, browserslist, es-toolkit
+
+### Notes
+
+- glob/minimatch (moderate, build-time) stay: pulled by vite-plugin-pwa, the only automatic fix is a breaking downgrade
+
 ## [v0.4.0] - 2026-06-30 — Messaging
 
 ### Added
